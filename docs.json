@@ -1,32 +1,69 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Mint Starter Kit",
+  "name": "Orion Public Docs",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#0d9488",
+    "light": "#14b8a6",
+    "dark": "#134e4a"
   },
   "favicon": "/favicon.svg",
   "navigation": {
     "tabs": [
       {
+        "tab": "Docs",
+        "groups": [
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "core-concepts/projects",
+              "core-concepts/deep-analysis",
+              "core-concepts/chat"
+            ]
+          },
+          {
+            "group": "Profile & Settings",
+            "pages": [
+              "profile-settings/user-onboarding",
+              "profile-settings/profile-management",
+              "profile-settings/user-preferences",
+              "profile-settings/integrations"
+            ]
+          },
+          {
+            "group": "Chat",
+            "pages": [
+              "chat/basics-navigation",
+              "chat/share-conversations",
+              "chat/setting-up-analysis",
+              "chat/quick-vs-deep-analysis",
+              "chat/reviewing-insights",
+              "chat/file-uploads",
+              "chat/memory",
+              "chat/best-practices"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/global-configuration",
+              "configuration/company-information",
+              "configuration/data-sources",
+              "configuration/user-management"
+            ]
+          }
+        ]
+      },
+      {
         "tab": "Guides",
         "groups": [
           {
             "group": "Getting started",
-            "pages": [
-              "index",
-              "quickstart",
-              "development"
-            ]
+            "pages": ["index", "quickstart", "development"]
           },
           {
             "group": "Customization",
-            "pages": [
-              "essentials/settings",
-              "essentials/navigation"
-            ]
+            "pages": ["essentials/settings", "essentials/navigation"]
           },
           {
             "group": "Writing content",
@@ -52,9 +89,7 @@
         "groups": [
           {
             "group": "API documentation",
-            "pages": [
-              "api-reference/introduction"
-            ]
+            "pages": ["api-reference/introduction"]
           },
           {
             "group": "Endpoint examples",
@@ -71,21 +106,21 @@
     "global": {
       "anchors": [
         {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
+          "anchor": "Website",
+          "href": "https://bygravity.com",
+          "icon": "globe"
         },
         {
           "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
+          "href": "https://bygravity.com/resources",
           "icon": "newspaper"
         }
       ]
     }
   },
   "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "light": "/logo/orion-logo-charcoal.svg",
+    "dark": "/logo/orion-logo-dark.svg"
   },
   "navbar": {
     "links": [
@@ -102,21 +137,20 @@
   },
   "contextual": {
     "options": [
-     "copy",
-     "view",
-     "chatgpt",
-     "claude",
-     "perplexity",
-     "mcp",
-     "cursor",
-     "vscode"
-   ]
+      "copy",
+      "view",
+      "chatgpt",
+      "claude",
+      "perplexity",
+      "mcp",
+      "cursor",
+      "vscode"
+    ]
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+      "x": "https://x.com/OrionByGravity",
+      "linkedin": "https://linkedin.com/company/gravity-foundation"
     }
   }
 }
