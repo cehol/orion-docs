@@ -65,6 +65,17 @@ When you use an XLSX file as a data source, you'll see the file appear in the **
   as clean tables with clear column headers.
 </Tip>
 
+## Providing Context for File Uploads
+
+When uploading files, especially new documents that Orion hasn't seen before, provide supplemental context about the file to help Orion interpret it correctly:
+
+- **Describe the file contents** - Explain what the file contains and its purpose
+- **List column names** (for spreadsheets) - Specify what columns are included
+- **Indicate the source** - Mention where the file came from (e.g., "downloaded from GitHub", "exported from our CRM")
+- **Explain the context** - Share relevant details about the data (e.g., "this contains merge history for my team members")
+
+Orion can examine the first few rows of a file and make assumptions, but providing this additional context upfront makes a substantial difference in how Orion interprets and uses the file in your analysis.
+
 ## File Upload Tips
 
 - **File size** - Keep files reasonably sized for faster uploads (typically under 10MB)
