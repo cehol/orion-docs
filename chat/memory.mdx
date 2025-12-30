@@ -6,17 +6,162 @@ icon: "brain"
 
 Learn how Orion's memory system works and how it impacts your Chat experience.
 
-<Info>
-  This page is under construction. Check back soon for detailed documentation on
-  Memory.
-</Info>
-
 ## Overview
 
-This guide covers:
+Memory allows Orion to remember important information about your preferences, project specifics, and data requirements. This guide covers:
 
 - How memory works in Orion
 - Memory isolation in projects
-- Cross-project memory considerations
-- Memory preferences and settings
+- What can be remembered
+- How memory is created
 - Managing memory for optimal performance
+
+## What Is Memory?
+
+Memory is Orion's way of remembering important information that helps it provide better insights and responses. Memory works in the background and is not shown in the UI, but it significantly enhances Orion's ability to understand your needs and preferences.
+
+## Memory Isolation
+
+### Project-Specific Memory
+
+**Memory is isolated to specific projects.** Every memory has a private project toggle, and this should always be toggled because memory is specific to:
+
+- **Users** - Your personal preferences and requirements
+- **Projects** - Project-specific data, filters, and context
+- **Insights** - Information relevant to specific analyses
+
+This isolation ensures that memories from one project don't interfere with another, keeping your data and preferences organized and contextually relevant.
+
+<Warning>
+**Always keep the private project toggle enabled** for memory. This ensures proper isolation and prevents cross-project memory leakage.
+</Warning>
+
+## What Can Be Remembered?
+
+Memory can capture virtually any information that helps Orion understand your needs better. Here are common examples:
+
+### Project-Specific Information
+
+- **Data preferences:** "We always use a specific filter" or "Our data is structured in a particular way"
+- **Process requirements:** "We always run reports on the first of the month"
+- **Project context:** Specific requirements for all future reports or analyses
+
+### Personal Preferences
+
+- **Format preferences:** "I prefer weekly portfolio summaries with clear actions and three bullet points"
+- **Visualization preferences:** Preferred chart types, table formats, or data presentation styles
+- **Communication style:** How you like information presented or organized
+
+### Data and Analysis Requirements
+
+- **Calculation methods:** How specific metrics should be calculated
+- **Data sources:** Which sources to prioritize or how to interpret data
+- **Quality standards:** What constitutes acceptable data or analysis
+
+<Tip>
+**Memory can be anything** - if it's relevant to how you work with Orion, it's worth remembering. The more context Orion has, the better it can build insights.
+</Tip>
+
+## How Memory Works
+
+### Where can I see Orion's Memories?
+
+Memory operates in the background and is not displayed in the UI. However, you can check what Orion remembers by asking:
+
+```plaintext
+You: "What is the memory that I currently have here?"
+Orion: [Shows you what it remembers for the current project]
+```
+
+### Two Paths to Memory Creation
+
+Orion can add information to memory through two paths:
+
+#### 1. Automatic Memory Detection
+
+During a conversation, Orion may flag something important that you've mentioned and automatically add it to memory. You'll see a notification in the UI when Orion is adding something to memory, such as:
+
+- Specific parameters you want defined
+- Requirements for future reports
+- Important preferences or constraints you've mentioned
+
+#### 2. Explicit Memory Requests
+
+For information that's particularly important, you can explicitly tell Orion to remember it:
+
+```plaintext
+You: "I want you to remember that we always use the Q4 filter for year-end reports"
+Orion: [Confirms and adds to memory]
+
+You: "Remember that I prefer data tables over pie charts"
+Orion: [Adds your preference to memory]
+```
+
+<Tip>
+**Be explicit for important information.** If something is critical to how you work, explicitly tell Orion to remember it rather than relying on automatic detection.
+</Tip>
+
+## Best Practices
+
+### When to Use Memory
+
+Memory is an excellent tool for improving Orion's context and building better insights. Use it to:
+
+- **Standardize processes** - Remember recurring requirements or workflows
+- **Personalize experience** - Capture your preferences for formatting and presentation
+- **Maintain consistency** - Ensure Orion follows your data standards and filters
+- **Save time** - Avoid repeating the same instructions in every conversation
+
+### What to Remember
+
+Focus on remembering information that:
+
+- ✅ Applies to multiple future conversations
+- ✅ Affects how Orion should analyze or present data
+- ✅ Represents your preferences or requirements
+- ✅ Helps Orion understand your project context better
+
+### Memory Management
+
+- **Check memory periodically** - Ask Orion what it remembers to ensure accuracy
+- **Update when needed** - If your preferences change, tell Orion to update its memory
+- **Be project-aware** - Remember that memory is project-specific, so set it up in each relevant project
+- **Use explicit requests** - For critical information, don't rely solely on automatic detection
+
+##  FAQs
+
+**Q: Can I see all my memories in one place?**  
+A: Memory works in the background and isn't displayed in the UI. You can ask Orion "What do you remember?" in any project to see what it has stored.
+
+**Q: Does memory transfer between projects?**  
+A: No. Memory is isolated to each project. You'll need to set up memory in each project where you want Orion to remember specific information.
+
+**Q: How do I update or remove a memory?**  
+A: Simply tell Orion what has changed or what you want it to forget. For example: "Forget that I preferred pie charts - I now want bar charts instead."
+
+**Q: Will Orion remember things from past conversations automatically?**  
+A: Orion may flag important information during conversations and add it to memory automatically. You'll see a notification when this happens. For critical information, explicitly tell Orion to remember it.
+
+**Q: How does memory improve my experience?**  
+A: Memory provides additional context that helps Orion build better insights. The more Orion understands about your preferences, data structure, and requirements, the more accurate and useful its analyses become.
+
+## Tips for Success
+
+### Start Early
+
+Set up memory early in your project to establish preferences and requirements from the beginning.
+
+### Be Specific
+
+When asking Orion to remember something, be as specific as possible:
+
+- ✅ "Remember that I prefer weekly summaries with three bullet points and clear action items"
+- ❌ "Remember my preferences"
+
+### Review and Refine
+
+Periodically check what Orion remembers and update it as your needs evolve. Memory should reflect your current working style, not outdated preferences.
+
+### Use Memory Strategically
+
+Memory is most valuable for information that applies across multiple conversations. Don't worry about remembering one-off requests - focus on patterns and preferences that will improve future interactions.
