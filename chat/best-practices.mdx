@@ -38,13 +38,11 @@ Review all these areas to ensure consistency.
 
 ### Memory Configuration
 
-- **Always enable memory** for each project
-- **Isolate memory to one project** - each project should have its own memory context
-- Memory should be ticked/checked for each project by default
+- **Private Project** - each project should have its own memory context
 
 ### Use Relative Dates
 
-When creating recurring assignments, use relative date instructions instead of absolute dates. Include the word "evergreen" in your plan to ensure all assignment instructions, queries, and generated code use relative dates that will work when rerun.
+When creating recurring assignments, use relative date instructions instead of absolute dates. Include the word "evergreen" to ensure all assignment instructions, queries, and generated code use relative dates that will work when rerun.
 
 ## Crafting Effective Prompts
 
@@ -65,15 +63,44 @@ When uploading documents or spreadsheets, provide supplemental context:
 - What the data represents
 - Any relevant background information
 
-For example: "I'm uploading a spreadsheet. It has these following columns and it came from this source. It's a merge history from GitHub and contains details about team members."
+For example: "I uploaded a spreadsheet. It has these following columns and it came from this source. It's a merge history from GitHub and contains details about team members."
 
 ### Explore Data First
 
-Before launching a full analysis, have Orion explore the data first. Start a chat by asking "tell me a little bit about the data that's available." This helps Orion understand the data structure before running deep analysis tasks.
+Get Orion familiar with your data before diving in. Start by asking "tell me a little bit about the data that's available." This quick step helps Orion understand your data structure and confirms it has the access it needs, setting you up for more effective analysis down the road.
+
 
 ### Figure Out Your Assumptions
 
 Identify the assumptions you make as a human analyst and explicitly state them to Orion. Don't assume Orion has background knowledge - provide that extra context upfront, even if it takes a few extra minutes.
+
+Here are some questions to help surface assumptions in data analysis work:
+
+**About the data itself**
+- What do you believe is true about how this data was collected?
+- What are you taking for granted about the completeness of this dataset?
+- What do you assume the values in each field actually represent?
+
+**About the problem and context**
+- What do you believe caused the patterns you expect to find?
+- What are you assuming about how this data relates to the real-world phenomenon you're studying?
+- What do you take as given about the time period this data covers?
+
+**About the analysis approach**
+- What must be true about the data for your chosen method to be valid?
+- What are you assuming about the relationships between variables?
+- What do you believe about how representative this sample is of the broader population you care about?
+
+**About stakeholders and use**
+- What are you assuming about what the audience already knows or believes?
+- What do you take for granted about how the results will be used?
+- What do you assume the decision-maker actually needs from this analysis?
+
+**About yourself**
+- What prior beliefs might be shaping which patterns you notice or ignore?
+- What are you assuming you understand correctly about the domain?
+- Where might your expertise (or lack of it) create blind spots?
+
 
 ## Iterating on Analyses
 
@@ -163,7 +190,6 @@ This approach smooths out most issues and prevents them from recurring.
 
 When troubleshooting an insight, use the insight chat rather than starting a new project chat. The insight chat has access to:
 - The Python code that generated the results
-- The full DAG (directed acyclic graph) of the analysis
 - All the logic that was executed
 
 You can ask questions like "what logic made this?" or "this was wrong, correct it" and create a new assignment based on those corrections.
@@ -200,20 +226,35 @@ Orion has access to exceptional tools, but they need to be used in the right ord
 - Identifying missing information early
 - Ensuring proper tool sequencing
 
-### Rerun Settings
+### Recurring Insights
 
 When creating recurring assignments, **always tick the box to rerun the same code** to ensure consistency.
 
-## Project Settings Tips
+## Project Instructions Tips
 
 ### Visualization Preferences
 
-In project settings, you can specify:
+In project instructions, you can specify:
 - Chart types and formats (e.g., "three to five columns of numeric and categorical optimized for waterfall")
 - Emoji preferences (you can request no emojis)
 - Output formatting preferences
 
 These settings heavily influence insight output, so configure them based on your needs.
+
+### Assignment Settings
+
+Assignment settings can be specified in multiple ways:
+
+- **During chat**: When creating an analysis from scratch in a chat conversation with Orion, you can specify assignment settings directly in your prompts
+- **On the analysis details page**: Click the "Insight Format" button (currently labeled "Advanced Settings" but will be renamed to "Insight Format" soon) to configure settings for existing analyses
+
+> **Note**: A screenshot showing the location of the "Insight Format" button would be helpful for users to find this feature.
+
+**Important**: If an assignment is already running, any edits you make to project or assignment settings will only be applied if:
+- The assignment is re-run, or
+- A new assignment is created
+
+Settings changes do not affect assignments that are currently in progress.
 
 ### Automation Features
 
@@ -231,7 +272,7 @@ When available, leverage automation features:
 4. **Use "remember this"** - explicitly request memory formation
 5. **Start small with data** - expand date ranges after it's working
 6. **Use relative dates** - include "evergreen" for recurring assignments
-7. **Let Orion debug itself** - use troubleshooting prompts
+7. ** Ask Orion to Debug Itself** - use troubleshooting prompts
 8. **Use insight chat for follow-ups** - it has better context
 9. **Explore data first** - understand structure before deep analysis
 10. **Provide context for uploads** - don't assume Orion will figure it out
