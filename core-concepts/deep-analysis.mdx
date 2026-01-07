@@ -4,21 +4,119 @@ description: "Run comprehensive, multi-step analyses with Orion's Deep Analysis 
 icon: "magnifying-glass-chart"
 ---
 
-Deep Analysis enables Orion to perform comprehensive, multi-step analytical tasks that go beyond simple chat interactions.
-
-<Info>
-  This page is under construction. Check back soon for detailed documentation on
-  Deep Analysis.
-</Info>
+Deep Analysis enables Orion to perform comprehensive, multi-step analytical tasks that go beyond simple chat interactions. This mode creates a comprehensive new insight from scratch when your question requires new research that goes beyond existing project knowledge.
 
 ## Overview
 
-Deep Analysis is designed for complex analytical workflows that require:
+Deep Analysis is automatically triggered when your question requires comprehensive investigation. It's designed for complex analytical workflows that require:
 
 - Multiple data sources
-- Iterative exploration
+- New research or data collection
+- Comprehensive investigations across multiple data sources
+- Building insights from scratch
+- Complex multi-step research processes
 - Detailed reasoning and methodology
 
-## Getting Started
+You don't manually switch to Deep Analysis mode - Orion automatically determines when a question requires this level of investigation and guides you through the process.
 
-More content coming soon.
+## How Deep Analysis Works
+
+When you ask Orion a question, it first checks existing knowledge through [memory](/chat/memory), [project settings](/core-concepts/projects), and past insights. If your question requires new research that goes beyond what Orion already knows, it will automatically enter Deep Analysis mode.
+
+The Deep Analysis process follows four distinct phases:
+
+### 1. Clarifying Questions Phase
+
+Orion will ask follow-up questions to fully understand your needs. This is your opportunity to:
+- Expand on your initial question
+- Add important context
+- Clarify specific requirements
+- Provide additional details that will improve the analysis
+
+**Don't rush this phase** - the more context you provide, the better your final insight will be.
+
+### 2. Task Plan Generation
+
+Orion generates a **Deep Analysis task** that breaks down all the steps it will take to complete your analysis.
+
+<Warning>
+**Review this task plan carefully before proceeding.** It shows you exactly what Orion plans to do and ensures you're aligned on the approach. This is your chance to course-correct before Orion spends 30-45 minutes analyzing.
+</Warning>
+
+### 3. Manual Confirmation Required
+
+Unlike Quick Chat, Deep Analysis won't start automatically. Orion will ask you for confirmation first, and then you need to **verbally tell Orion to begin**:
+- "Start the analysis"
+- "Begin the insight"
+- "Let's do it"
+- "Start the insight"
+
+Be explicit so Orion knows you're ready to proceed.
+
+### 4. Processing & Notification
+
+- Deep Analysis typically takes **30-45 minutes**
+- You'll receive an **email notification** when complete
+- You can close the chat and continue other work while Orion processes
+- The completed insight will be available in your project
+
+## What Triggers Deep Analysis?
+
+Orion enters Deep Analysis mode when you ask questions that require:
+
+- New research or data collection
+- Analysis that hasn't been done before
+- Comprehensive investigations across multiple data sources
+- Building insights from scratch
+- Complex multi-step research processes
+
+### Example Questions That Trigger Deep Analysis
+
+```plaintext
+You: "What's the correlation between our pricing strategy and customer 
+retention across different segments?"
+Orion: [Asks clarifying questions, generates task plan, waits for confirmation]
+
+You: "Analyze how our competitors are positioning their new product launches"
+Orion: [Enters Deep Analysis - needs to conduct new research]
+
+You: "Compare our Q3 performance against industry benchmarks"
+Orion: [Deep Analysis required - comprehensive investigation needed]
+```
+
+## Best Practices
+
+<Tip>
+**Answer clarifying questions thoroughly.** Take your time during the Q&A phase. The more context you provide upfront, the better aligned your final insight will be with what you need.
+</Tip>
+
+<Tip>
+**Review the task plan carefully.** This is your opportunity to ensure Orion's approach matches your expectations. Ask for changes if something doesn't look right.
+</Tip>
+
+<Tip>
+**Be strategic about timing.** Since Deep Analysis takes 30-45 minutes, consider batching related questions together or starting an analysis before a break.
+</Tip>
+
+## After Deep Analysis Completes
+
+Once a Deep Analysis completes, you can use [Quick Chat](/chat/quick-vs-deep-analysis) to refine the insight, ask follow-up questions, or adjust formatting - all instantly. The completed insight becomes part of your project's knowledge base, so future questions about it can be answered immediately.
+
+## Frequently Asked Questions
+
+**Q: Can I use Quick Chat while a Deep Analysis is running?**  
+A: Yes! You can continue asking questions about other topics or projects while a Deep Analysis runs in the background.
+
+**Q: What happens if I don't confirm a Deep Analysis task?**  
+A: Nothing - Orion waits for your explicit confirmation. You can revise your question, ask for changes to the task plan, or cancel entirely.
+
+**Q: Where do I find completed Deep Analysis insights?**  
+A: You'll receive an email notification with the insight. For questions on the insight, click "Ask Orion" to continue the conversation.
+
+**Q: Can a follow-up question trigger another Deep Analysis?**  
+A: Yes. If your follow-up question requires new research, Orion will automatically transition to Deep Analysis mode and let you know.
+
+## Learn More
+
+- Learn about the differences between [Quick Chat and Deep Analysis](/chat/quick-vs-deep-analysis)
+- Understand how Orion uses [memory](/chat/memory) and [projects](/core-concepts/projects) to determine when Deep Analysis is needed
